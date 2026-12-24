@@ -90,7 +90,7 @@ const Foods: React.FC<FoodsProps> = ({ updateNutrients }) => {
         </div>
       )}
       {selectedFoods.length > 0 && (
-        <h3 className="selectedFoodsLabel">Selected foods</h3>
+        <h3 className="selectedFoodsLabel">已選食物</h3>
       )}
       {selectedFoods.map((selectedFood) => (
         <SelectedFood
