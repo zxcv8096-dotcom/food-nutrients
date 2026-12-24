@@ -14,19 +14,19 @@ const tutorial = (): void => {
 
     const steps: StepOptions[] = [
       {
-        text: "Select the foods from the dropdown",
+        text: "從下拉選單選擇食物。",
         attachTo: { element: ".foodSelector", on: "bottom" },
-        buttons: [{ text: "Next", action: tour.next }],
+        buttons: [{ text: "下一步", action: tour.next }],
       },
       {
-        text: "Then you will see the total calories and macro nutrients.",
+        text: "接著即可查看總熱量與巨量營養素。",
         attachTo: { element: ".macroNutrients", on: "bottom" },
-        buttons: [{ text: "Next", action: tour.next }],
+        buttons: [{ text: "下一步", action: tour.next }],
       },
       {
-        text: "And also all micro nutrients and % of daily recommended values.",
+        text: "也能查看各項微量營養素及占每日建議攝取量的百分比。",
         attachTo: { element: ".microNutrients", on: "left" },
-        buttons: [{ text: "Thanks, enjoy!", action: tour.next }],
+        buttons: [{ text: "完成，開始使用！", action: tour.next }],
       },
     ];
 
