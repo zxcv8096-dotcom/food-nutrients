@@ -13,7 +13,7 @@ const MacroNutrient: React.FC<MacroNutrientProps> = ({
 }) => {
   return (
     <div className="macroNutrient">
-      <div>{name}</div>
+      <div>{({ Calories: "熱量", Proteins: "蛋白質", Carbs: "碳水化合物", Fats: "脂肪", Fat: "脂肪" } as Record<string, string>)[name] || name}</div>
       <div>
         {amount} {units}
       </div>
