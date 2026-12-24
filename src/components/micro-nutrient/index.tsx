@@ -85,7 +85,7 @@ const MicroNutrient: React.FC<MicroNutrientProps> = ({
     <div key={name} className="microNutrient">
       <div className="microNutrientName">
         <a target="_blank" rel="noopener noreferrer" href={wiki}>
-          {name}
+          {({"Vitamin A":"維生素A","Vitamin B1":"維生素B1","Vitamin B2":"維生素B2","Vitamin B3":"菸鹼素（B3）","Vitamin B5":"泛酸（B5）","Vitamin B6":"維生素B6","Vitamin B7":"生物素（B7）","Vitamin B9":"葉酸（B9）","Vitamin B12":"維生素B12","Vitamin C":"維生素C","Vitamin E":"維生素E","Vitamin K":"維生素K","Choline":"膽鹼","Calcium":"鈣","Chloride":"氯","Chromium":"鉻","Copper":"銅","Iodine":"碘","Iron":"鐵","Magnesium":"鎂","Manganese":"錳","Molybdenum":"鉬","Phosphorus":"磷","Potassium":"鉀","Selenium":"硒","Sodium":"鈉","Zinc":"鋅","Isoleucine":"異白胺酸","Histidine":"組胺酸","Leucine":"白胺酸","Lysine":"離胺酸","Methionine":"甲硫胺酸","Phenylalanine":"苯丙胺酸","Tryptophan":"色胺酸","Threonine":"蘇胺酸","Valine":"纈胺酸","α-Linolenic acid":"α-次亞麻油酸","Linoleic acid":"亞麻油酸"} as Record<string, string>)[name] || name}
         </a>
       </div>
       <div className="microNutrientProgressBar">
