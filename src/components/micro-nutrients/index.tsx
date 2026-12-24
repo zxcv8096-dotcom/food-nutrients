@@ -42,7 +42,7 @@ const MicroNutrients: React.FC<MicroNutrientsProps> = ({
     <div className="microNutrients">
       {Object.keys(microNutrientsByType).map((microNutrientsByTypeName) => (
         <div key={microNutrientsByTypeName} className="microNutrientType">
-          <span className="nutrientType">{microNutrientsByTypeName}</span>
+          <span className="nutrientType">{({ Vitamins: "維生素", Minerals: "礦物質", "Essential Amino Acids": "必需胺基酸", "Essential Fatty Acids": "必需脂肪酸" } as Record<string, string>)[microNutrientsByTypeName] || microNutrientsByTypeName}</span>
           {microNutrientsByType[microNutrientsByTypeName].map(
             (microNutrient) => (
               <MicroNutrient
