@@ -31,9 +31,9 @@ const MacroPieChart: React.FC<MacroPieChartProps> = ({
   const pieChartData = () => {
     const total = getTotalMacroNutrients();
     return [
-      { name: "Proteins", value: calculatePercentage(proteins, total) },
-      { name: "Carbs", value: calculatePercentage(carbohydrates, total) },
-      { name: "Fat", value: calculatePercentage(fat, total) },
+      { name: "蛋白質", value: calculatePercentage(proteins, total) },
+      { name: "碳水化合物", value: calculatePercentage(carbohydrates, total) },
+      { name: "脂肪", value: calculatePercentage(fat, total) },
     ];
   };
 
@@ -44,7 +44,7 @@ const MacroPieChart: React.FC<MacroPieChartProps> = ({
     labels: info.map((item) => item.name),
     datasets: [
       {
-        label: "Percentage of Macro Nutrients",
+        label: "巨量營養素比例",
 
         data: info.map((item) => item.value),
         backgroundColor: ["#5ca0d3", "#64CEAA", "#f9fd50"],
@@ -55,8 +55,8 @@ const MacroPieChart: React.FC<MacroPieChartProps> = ({
   return (
     <div className="macroNutrient macroChart">
       {getTotalMacroNutrients() === 0 ? (
-        <Tooltip title="Macro Nutrients Ratio">
-          <img className="macroChartEmpty" src={emptyGraph} alt="Empty Graph" />
+        <Tooltip title="巨量營養素比例">
+          <img className="macroChartEmpty" src={emptyGraph} alt="尚無圖表資料" />
         </Tooltip>
       ) : (
         <>
